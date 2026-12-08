@@ -1,10 +1,10 @@
 ## Activities
 <div align="left"> 
-  <img alt="github stats" height="170px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ryopengin&layout=compact&count_private=true" />
+  <img alt="github stats" height="170px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suzukimagure&layout=compact&count_private=true" />
 </div>
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ryopengin&theme=default)
-![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ryopengin&theme=default)
-![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ryopengin&theme=default)
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=ryopengin&theme=default)
-![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ryopengin&theme=default&utcOffset=8)
+![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=suzukimagure&theme=default)
+![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=suzukimagure&theme=default)
+![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=suzukimagure&theme=default)
+![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=suzukimagure&theme=default)
+![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=suzukimagure&theme=default&utcOffset=9)
