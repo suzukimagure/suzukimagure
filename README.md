@@ -6,7 +6,7 @@
 ## Works
 - [ポケット証明写真（ポケ写）](https://github.com/suzukimagure/pokesya) — スマホで証明写真を作るWebアプリ（[公開ページ](https://suzukimagure.github.io/pokesya/)）
 - [OtoLink](https://github.com/suzukimagure/otolink) — クレジット表記で使える音楽を配信するサイト（開発中）
-- [change-seats-web](https://github.com/suzukimagure/change-seats-web) — 席替えアプリ（[公開ページ](https://suzukimagure.github.io/change-seats-web/)）
+- [change-seats-web](https://github.com/suzukimagure/change-seats-web) — kado氏の「change-seats」のフォーク。Web移植と「出席番号のみモード」の追加を担当（[公開ページ](https://suzukimagure.github.io/change-seats-web/)）
 - [motiberogu](https://github.com/suzukimagure/motiberogu) — モチベーション管理アプリ（Python）
 
 ## Links
