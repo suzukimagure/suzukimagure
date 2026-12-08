@@ -11,7 +11,7 @@
 
 ## Links
 - X: [@suzu_kimagure](https://x.com/suzu_kimagure)
-- AtCoder: [suzu_kimagure](https://atcoder.jp/users/suzu_kimagure)
+- AtCoder: [suzu_kimagure](https://atcoder.jp/users/suzu_kimagure) [![AtCoder Rating](https://img.shields.io/endpoint?url=https://atcoder-badges.now.sh/api/atcoder/json/suzu_kimagure)](https://atcoder.jp/users/suzu_kimagure)
 
 ## Activities
 <div align="left"> 
